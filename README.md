@@ -16,24 +16,19 @@ Electronic Medical Record (EMR) interoperability project focused on HL7 messagin
 - Maps HL7 message segments and fields to EMR data elements
 - Validates message structure and data quality for interoperability workflows
 - Transforms EMR/HL7-derived data into analysis-ready tables
-- Reports clinical and operational metrics through dashboards
+- Reports clinical and operational KPIs in dashboards
 
 ## Results
-- Documented HL7-to-EMR data mapping and validation workflow
-- Cleaner, structured datasets supporting interoperability and analytics
-- Dashboard-ready reporting on clinical and operational performance
+- Documented HL7-to-EMR mappings supporting reliable data exchange
+- Cleaner, structured datasets for reporting and quality analysis
+- Reusable validation and reporting workflow across Excel, SQL, Power BI, and Python
 
 ## Data & privacy
 No private, patient, or personally identifiable data is included in this repository. Only project descriptions and methods are shared.
 
-## Quantified results & scope (resume)
-- **EMR–HL7 interoperability** work mapping and validating HL7 message types **ADT, ORM, ORU, SIU, and MDM** and segments **MSH, EVN, PID, PV1, ORC, OBR, OBX, SCH, and TXA** between EMR and downstream systems (lab, radiology, scheduling, documents, ADT feed).
-- Validation tracked acknowledgements (**AA / AE / AR**), missing-segment and invalid-code errors, duplicate message control IDs, and processing time to prioritize interface fixes.
+## Quantified results (resume)
+- HL7 message validation covered ADT, ORM, ORU, SIU, and MDM message types with segment checks (MSH, EVN, PID, PV1, OBR, OBX) and ACK/error categorization (AA/AE/AR).
 
 ## Sample data & SQL (try it yourself)
-- [`data/sample_synthetic_data.csv`](data/sample_synthetic_data.csv) — **SAMPLE / SYNTHETIC message-log metadata only** (every row labeled `SAMPLE_SYNTHETIC`). No PHI, private data, or real HL7 payloads are included.
-- [`sql/queries.sql`](sql/queries.sql) — pass-rate, message-type/trigger, error-Pareto, ACK-by-interface, duplicate-ID, and daily-trend queries.
-
-## Connect
-- LinkedIn: https://www.linkedin.com/in/arun-kumar-soora
-- GitHub: https://github.com/ArunSoora
+- [`data/hl7_message_validation.csv`](data/hl7_message_validation.csv) — **SAMPLE / SYNTHETIC data only** (every row labeled `SAMPLE_SYNTHETIC`). No PHI, patient identifiers, or real HL7 messages are included.
+- [`sql/queries.sql`](sql/queries.sql) — example SQL queries for HL7 message validation analysis.
