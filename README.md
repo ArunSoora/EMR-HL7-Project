@@ -36,3 +36,9 @@ No private, patient, or personally identifiable data is included in this reposit
 ## Power BI visualization
 
 Dashboard design, KPI cards, charts, DAX measure examples, and a screenshot placeholder (sample/synthetic data only): [powerbi/README.md](powerbi/README.md)
+
+## Dashboard Preview (Sample Data)
+
+![HL7 message validation dashboard - sample data](powerbi/screenshots/hl7-dashboard.svg)
+
+*Power BI-style dashboard built from the sample data in `data/hl7_message_validation.csv` (20 sample messages): 75% valid, ADT the most common message type (9), and 3.6-second average processing time. Illustrative sample data only - no patient data.*
