@@ -32,3 +32,7 @@ No private, patient, or personally identifiable data is included in this reposit
 ## Sample data & SQL (try it yourself)
 - [`data/hl7_message_validation.csv`](data/hl7_message_validation.csv) — **SAMPLE / SYNTHETIC data only** (every row labeled `SAMPLE_SYNTHETIC`). No PHI, patient identifiers, or real HL7 messages are included.
 - [`sql/queries.sql`](sql/queries.sql) — example SQL queries for HL7 message validation analysis.
+
+## Power BI visualization
+
+Dashboard design, KPI cards, charts, DAX measure examples, and a screenshot placeholder (sample/synthetic data only): [powerbi/README.md](powerbi/README.md)
